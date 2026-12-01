@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بوابة العميل (ديمو) | الأفق للخدمات المتكاملة</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+</head>
+<body>
+<div class="demo-bar">نسخة تجريبية — بيانات وهمية لعميل افتراضي. <a href="../index.html">العودة لموقع الشركة</a></div>
+
+<div class="app">
+  <aside class="side">
+    <a class="side__brand" href="../index.html">
+      <span class="side__mark">AU</span>
+      <span><b>الأفق</b><small>بوابة العميل — ديمو</small></span>
+    </a>
+    <span class="side__label">موقعي</span>
+    <a href="#home" data-view="home" class="is-active">نظرة عامة</a>
+    <a href="#tickets" data-view="tickets">بلاغاتي</a>
+    <a href="#invoices" data-view="invoices">الفواتير</a>
+    <a href="#reports" data-view="reports">التقارير الشهرية</a>
+    <span class="side__label">الأفق</span>
+    <a href="../index.html">موقع الشركة</a>
+    <a href="../services.html">الخدمات</a>
+    <div class="side__foot"><a href="../demo/index.html" data-logout>تسجيل الخروج</a></div>
+  </aside>
+  <div class="side__backdrop"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="burger-dash" type="button" aria-label="القائمة">☰</button>
+      <h1 id="view-title">نظرة عامة</h1>
+      <div class="topbar__user" style="margin-inline-start:auto"><span class="avatar" data-user-initial>م</span><span><b data-user-name>—</b><small data-user-role>—</small></span></div>
+    </header>
+
+    <div class="content" data-shell="client" style="visibility:hidden">
+      <section data-panel="home">
+        <div class="hero-card">
+          <div><h2>مجمع النخيل الإداري</h2><p>عقد المتقدمة · ٤٢٬٠٠٠ م² · فريق مقيم ١٢ فردًا · مدير الحساب: م. داليا فتحي</p></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><span class="pill">الالتزام ٩٨٪</span><span class="pill">٠ بلاغ متأخر</span></div>
+        </div>
+
+        <div class="kpis" style="margin-top:16px">
+          <div class="kpi"><div class="kpi__top"><div><small>بلاغات مفتوحة</small><b>٢</b></div><span class="kpi__icon kpi__icon--warn">!</span></div><span class="trend">تكييف — الطابق ٧</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>متوسط زمن الإغلاق</small><b>٣٫٢</b></div><span class="kpi__icon kpi__icon--ok">✓</span></div><span class="trend trend--up">ساعات — أفضل من الشهر الماضي</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>الفاتورة القادمة</small><b>٣٢٬٠٠٠</b></div><span class="kpi__icon kpi__icon--gold">ج.م</span></div><span class="trend">٥ ديسمبر</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>زيارات هذا الشهر</small><b>٤</b></div><span class="kpi__icon">📅</span></div><span class="trend">من ٤ مجدولة</span></div>
+        </div>
+
+        <div class="cols" style="margin-top:16px">
+          <div class="panel">
+            <div class="panel__head"><h3>بلاغاتي الأخيرة</h3><a class="btn btn--ghost btn--sm" href="#tickets" data-view="tickets">كل البلاغات</a></div>
+            <div class="table-scroll">
+              <table class="dt"><thead><tr><th>البلاغ</th><th>النوع</th><th>الحالة</th><th>الزمن</th></tr></thead>
+                <tbody>
+                  <tr><td>#TK-2481</td><td>تكييف — الطابق ٧</td><td><span class="badge badge--warn">جارٍ</span></td><td>٣ ساعات</td></tr>
+                  <tr><td>#TK-2475</td><td>نظافة — اللوبي</td><td><span class="badge badge--ok">مغلق</span></td><td>٢٠ دقيقة</td></tr>
+                  <tr><td>#TK-2460</td><td>كهرباء — المخزن</td><td><span class="badge badge--ok">مغلق</span></td><td>ساعة</td></tr>
+                </tbody></table>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><h3>آخر تحديثات</h3></div>
+            <div class="panel__body" style="padding:10px">
+              <div class="list">
+                <div class="list__item"><i>ف</i><div><b>الفني في الموقع</b><small>سيد كمال — تكييف الطابق ٧</small></div><span class="when">١٠:١٥</span></div>
+                <div class="list__item"><i>ت</i><div><b>تقرير نوفمبر جاهز</b><small>٣٤ بندًا — ٢ توصية</small></div><span class="when">أمس</span></div>
+                <div class="list__item"><i>ز</i><div><b>زيارة مجدولة</b><small>الخميس ٤ ديسمبر — ٩ ص</small></div><span class="when">بعد يومين</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="tickets" hidden>
+        <div class="page-title"><div><h2>بلاغاتي</h2><p>كل بلاغات مجمع النخيل</p></div>
+          <div class="toolbar"><select aria-label="تصفية"><option>كل الحالات</option><option>مفتوح</option><option>مغلق</option></select><button class="btn btn--primary btn--sm">+ بلاغ جديد</button></div></div>
+        <div class="panel"><div class="table-scroll">
+          <table class="dt"><thead><tr><th>البلاغ</th><th>النوع</th><th>الفني</th><th>فتح في</th><th>الحالة</th><th>الزمن</th></tr></thead>
+            <tbody>
+              <tr><td>#TK-2481</td><td>تكييف — الطابق ٧</td><td>سيد كمال</td><td>٢ ديسمبر ٨:٠٠ ص</td><td><span class="badge badge--warn">جارٍ</span></td><td>٣ ساعات</td></tr>
+              <tr><td>#TK-2475</td><td>نظافة — اللوبي</td><td>فريق ب</td><td>١ ديسمبر ٧:٣٠ ص</td><td><span class="badge badge--ok">مغلق</span></td><td>٢٠ دقيقة</td></tr>
+              <tr><td>#TK-2460</td><td>كهرباء — المخزن</td><td>هاني رشاد</td><td>٢٨ نوفمبر ٢:١٠ م</td><td><span class="badge badge--ok">مغلق</span></td><td>ساعة</td></tr>
+              <tr><td>#TK-2444</td><td>سباكة — دورات الطابق ٣</td><td>محمد عادل</td><td>٢٤ نوفمبر ١١:٠٥ ص</td><td><span class="badge badge--ok">مغلق</span></td><td>٤٥ دقيقة</td></tr>
+            </tbody></table>
+        </div></div>
+      </section>
+
+      <section data-panel="invoices" hidden>
+        <div class="page-title"><div><h2>الفواتير</h2><p>العقد السنوي — سداد شهري</p></div></div>
+        <div class="panel"><div class="table-scroll">
+          <table class="dt"><thead><tr><th>الفاتورة</th><th>البيان</th><th>المبلغ</th><th>الاستحقاق</th><th>الحالة</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>#INV-2210</td><td>عقد ديسمبر ٢٠٢٦</td><td>٣٢٬٠٠٠ ج.م</td><td>٥ ديسمبر</td><td><span class="badge badge--warn">مستحقة</span></td><td><button class="btn btn--primary btn--sm">سداد</button></td></tr>
+              <tr><td>#INV-2190</td><td>عقد نوفمبر ٢٠٢٦</td><td>٣٢٬٠٠٠ ج.م</td><td>٥ نوفمبر</td><td><span class="badge badge--ok">مدفوعة</span></td><td><button class="btn btn--ghost btn--sm">إيصال</button></td></tr>
+              <tr><td>#INV-2170</td><td>عقد أكتوبر ٢٠٢٦</td><td>٣٢٬٠٠٠ ج.م</td><td>٥ أكتوبر</td><td><span class="badge badge--ok">مدفوعة</span></td><td><button class="btn btn--ghost btn--sm">إيصال</button></td></tr>
+            </tbody></table>
+        </div></div>
+        <p style="color:var(--muted);font-size:13px">السداد في الديمو غير مفعّل — الزر يوضح مكان بوابة الدفع في النسخة الكاملة.</p>
+      </section>
+
+      <section data-panel="reports" hidden>
+        <div class="page-title"><div><h2>التقارير الشهرية</h2><p>كل تقرير يجمع: البلاغات، أزمنة الإغلاق، الاستهلاك، والتوصيات</p></div>
+          <div class="toolbar"><button class="btn btn--ghost btn--sm">تحميل PDF</button></div></div>
+        <div class="panel"><div class="panel__body">
+          <div class="metric"><span>الالتزام بزمن الاستجابة — نوفمبر</span><b>٩٨٪</b></div><div class="progress"><i data-bar="98"></i></div>
+          <div class="metric" style="margin-top:16px"><span>بلاغات مغلقة في الموعد</span><b>٤٢ من ٤٣</b></div><div class="progress"><i data-bar="97"></i></div>
+          <div class="metric" style="margin-top:16px"><span>خفض استهلاك الكهرباء عن أكتوبر</span><b>٦٪</b></div><div class="progress progress--gold"><i data-bar="6"></i></div>
+          <p style="color:var(--muted);font-size:13.5px;margin-top:20px">التوصيات: استبدال ٤ وحدات تكييف في الطابق ٧ قبل الصيف، وصيانة مضخات المياه في البدروم.</p>
+        </div></div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/dash.js"></script>
+<script>
+(function(){
+  var titles={home:'نظرة عامة',tickets:'بلاغاتي',invoices:'الفواتير',reports:'التقارير الشهرية'};
+  function show(v){
+    if(!titles[v]) v='home';
+    document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.getAttribute('data-panel')!==v;});
+    document.querySelectorAll('.side a[data-view]').forEach(function(a){a.classList.toggle('is-active',a.getAttribute('data-view')===v);});
+    document.getElementById('view-title').textContent=titles[v];
+    document.body.classList.remove('side-open');
+  }
+  document.querySelectorAll('[data-view]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();var v=a.getAttribute('data-view');history.replaceState(null,'','#'+v);show(v);window.scrollTo(0,0);});
+  });
+  show((location.hash||'#home').slice(1));
+})();
+</script>
+</body>
+</html>
