@@ -9,8 +9,10 @@ A complete Arabic (RTL) services-company template: six public pages, an operatio
 | --- | --- |
 | **معاينة مباشرة / Live preview** | https://volex960.github.io/services/ |
 | **ديمو تفاعلي / Interactive demo** | https://volex960.github.io/services/demo/ |
+| **لوحة الإدارة / Admin dashboard** | https://volex960.github.io/services/admin/ |
+| **بوابة المستخدم / User portal** | https://volex960.github.io/services/portal/ |
 | **دليل التركيب** | [`INSTALL-ar.md`](INSTALL-ar.md) |
-| **الترخيص** | [`LICENSE.md`](LICENSE.md) |
+| **الترخيص** | VIZORA Commercial License v1.0 — [`LICENSE.md`](LICENSE.md) |
 
 ## بيانات دخول الديمو
 | الدور | البريد | كلمة المرور |
@@ -65,7 +67,7 @@ HTML5 · CSS3 (متغيّرات، Grid، Flexbox) · JavaScript خالص (ES5 آ
 - لا يشمل بوابة دفع؛ زر السداد في بوابة العميل توضيحي.
 
 ## الترخيص
-الاستخدام بموجب ترخيص VIZORA التجاري — راجع [`LICENSE.md`](LICENSE.md). للباقة الكاملة (تعديل واستخدام في أعمال العملاء) تواصل معنا.
+الاستخدام بموجب **VIZORA Commercial License v1.0** (ترخيص VIZORA التجاري، الإصدار ١٫٠) — النص الكامل في [`LICENSE.md`](LICENSE.md). للباقة الكاملة (تعديل واستخدام في أعمال العملاء) تواصل معنا.
 
 ## الدعم
 واتساب: +44 7426 112003 — أو من صفحة المنتج في المتجر.
