@@ -61,6 +61,7 @@
       el.addEventListener('click', function (e) { e.preventDefault(); clearSession(); window.location.href = '../demo/index.html'; });
     });
     document.body.style.visibility = 'visible';
+    document.querySelectorAll('[data-shell]').forEach(function (el) { el.style.visibility = 'visible'; });
   }
 
   /* ---------- قائمة الجانب على الموبايل ---------- */
