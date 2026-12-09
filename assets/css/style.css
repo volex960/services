@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap");
 /* ==========================================================================
    الأفق للخدمات المتكاملة — قالب موقع شركة خدمات
    VIZORA · Services Company Template (Arabic, RTL)
@@ -8,7 +9,7 @@
   --blue:#1f5fbf;--blue-soft:#e8f0fb;--line:#e3e8ef;--ok:#1c7c54;
   --radius:12px;--shadow:0 20px 50px -32px rgba(13,27,42,.55);
   --wrap:1180px;--head-h:74px;
-  --font:"Segoe UI","Noto Kufi Arabic","Noto Sans Arabic","Geeza Pro",Tahoma,Arial,sans-serif;
+  --font:"IBM Plex Sans Arabic","Segoe UI","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
   --ease:cubic-bezier(.2,.7,.25,1);
 }
 *,*::before,*::after{box-sizing:border-box}
